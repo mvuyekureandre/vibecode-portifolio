@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "title": "Secure Campus E-Commerce Platform",
+    "description": "A secure e-commerce platform designed for campus environments with integrated payment systems and inventory management.",
+    "longDescription": "Built a comprehensive e-commerce solution tailored for university campuses. Features include secure authentication, real-time inventory tracking, integrated payment gateway, and admin dashboard for order management. The platform handles multiple vendors and supports campus-specific delivery options.",
+    "technologies": ["Next.js", "TypeScript", "Node.js", "MongoDB", "Stripe"],
+    "image": "/projects/ecommerce.jpg",
+    "githubUrl": "https://github.com",
+    "liveUrl": "https://example.com",
+    "category": "web",
+    "date": "2024"
+  },
+  {
+    "id": "2",
+    "title": "CCTV Installation System Setup",
+    "description": "Complete CCTV surveillance system design and installation for commercial and residential properties.",
+    "longDescription": "Designed and implemented end-to-end CCTV solutions including camera placement optimization, DVR/NVR configuration, remote viewing setup, and network integration. Projects include multi-building campus surveillance and retail store monitoring systems.",
+    "technologies": ["CCTV Systems", "Networking", "DVR/NVR", "IP Cameras", "Power over Ethernet"],
+    "image": "/projects/cctv.jpg",
+    "githubUrl": "https://github.com",
+    "liveUrl": null,
+    "category": "engineering",
+    "date": "2024"
+  },
+  {
+    "id": "3",
+    "title": "Python Turtle Game",
+    "description": "Interactive game built with Python Turtle graphics demonstrating object-oriented programming concepts.",
+    "longDescription": "A fun, educational game showcasing Python programming skills. Features include collision detection, score tracking, multiple difficulty levels, and smooth animations using the Turtle graphics library. Great for learning game development basics.",
+    "technologies": ["Python", "Turtle Graphics", "OOP"],
+    "image": "/projects/turtle-game.jpg",
+    "githubUrl": "https://github.com",
+    "liveUrl": null,
+    "category": "programming",
+    "date": "2023"
+  },
+  {
+    "id": "4",
+    "title": "WordPress E-commerce Store",
+    "description": "Fully functional online store built with WordPress and WooCommerce for small businesses.",
+    "longDescription": "Custom WordPress development with WooCommerce integration. Includes custom theme development, payment gateway setup, product management, shipping configuration, and SEO optimization. Delivered multiple client projects with custom branding.",
+    "technologies": ["WordPress", "WooCommerce", "PHP", "MySQL", "Elementor"],
+    "image": "/projects/wordpress-store.jpg",
+    "githubUrl": "https://github.com",
+    "liveUrl": "https://example.com",
+    "category": "web",
+    "date": "2024"
+  },
+  {
+    "id": "5",
+    "title": "Transformer Turns Ratio Lab",
+    "description": "Educational lab project for measuring and analyzing transformer turns ratio in electronics coursework.",
+    "longDescription": "Developed a complete lab setup and documentation for transformer characterization. Includes circuit design, measurement procedures, data analysis scripts in Python, and comprehensive lab report templates. Used for electronics engineering coursework.",
+    "technologies": ["Electronics", "Python", "Data Analysis", "Circuit Design"],
+    "image": "/projects/transformer-lab.jpg",
+    "githubUrl": "https://github.com",
+    "liveUrl": null,
+    "category": "engineering",
+    "date": "2023"
+  },
+  {
+    "id": "6",
+    "title": "Tech Startup Landing Page",
+    "description": "High-converting landing page for a tech startup with modern animations and lead capture.",
+    "longDescription": "Built a responsive, conversion-optimized landing page for a tech entrepreneurship venture. Features include smooth scroll animations, contact form integration, analytics setup, and mobile-first design. Achieved improved user engagement metrics.",
+    "technologies": ["React", "Tailwind CSS", "Framer Motion", "Vercel"],
+    "image": "/projects/landing-page.jpg",
+    "githubUrl": "https://github.com",
+    "liveUrl": "https://example.com",
+    "category": "business",
+    "date": "2024"
+  }
+]
