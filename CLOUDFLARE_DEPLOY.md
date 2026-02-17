@@ -2,6 +2,11 @@
 
 ## Project is ready for Cloudflare Pages (static export)
 
+This project includes:
+- `wrangler.jsonc` – tells Cloudflare to use the `./out` directory
+- `.nvmrc` – pins Node.js 18 for the build
+- `output: 'export'` in next.config.js – generates static files to `out/`
+
 ---
 
 ## Steps to Connect & Deploy
